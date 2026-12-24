@@ -1,50 +1,50 @@
-# Hey, I'm Ozodjon 👋
+# Ozodjon Yuldashev
 
-Building products alone is tough, but it teaches you everything from legal compliance to debugging broken production at 3 AM. I am a 19-year-old engineer shipping AI-native software, automating cloud infrastructure, and running full business operations as a Founder & CEO. Moving fast, breaking rules, and writing clean code.
+AI / Software Engineer from Samarkand, Uzbekistan. I build backend and AI services in Python and TypeScript and take each one from database schema to deployment and tests.
 
----
+## Selected work
 
-### 🛠️ What I Actually Do
+**MedQueue UZ** · electronic queue SaaS for clinics · [live demo](https://medqueue-demo.vercel.app)
+TypeScript, Fastify 5, Socket.io, Prisma, PostgreSQL, Redis, Next.js 15
+- 25-model database and a pure queue engine with 100% line coverage
+- Public API and HMAC-signed webhooks, staff audit log, patient consent, personal data export and deletion
+- AI booking assistant in Telegram with a fallback model
+- Offline mode for clinic screens, backups with restore checks, SMS alerts, 292 smoke checks against the live API
 
-* 💼 **Business & Strategy (CEO):** Validating MVPs, tweaking unit economics, handling legal stuff, and building B2B/B2C sales tunnels from scratch.
-* 🧠 **AI Engineering:** Integrating LLMs (OpenAI API), architecting autonomous agents, and building production-ready workflows with LangChain.
-* 💻 **Full-Stack Development:** Writing fast, resilient web systems using TypeScript, Next.js, and NestJS. No legacy code, just modern architecture.
-* ⚡ **Cloud & DevOps:** Setting up CI/CD pipelines, containerizing applications with Docker/Kubernetes, and deploying scalable servers on AWS.
-* 🎓 **Leadership:** Ex-Instructor at IT Park. I know how technologies work under the hood because I used to teach them to other developers.
+**TradeOut** · ML research on Binance futures
+Python, LightGBM, CatBoost, pandas, Parquet
+- Full pipeline: order book and trade collection, features, labeling, Purged K-Fold, backtest with real fees and funding
+- 9 preregistered experiments on data since 2020. Result: no edge on public data. Found and fixed a leak that produced a false AUC of 0.74
+- Execution module with a risk guard and kill switch, 239 tests, testnet only
 
----
+**Soliq Yordamchi** · RAG bot for the Tax Code of Uzbekistan (MVP)
+Python, aiogram, FastAPI, pgvector, Claude API, local multilingual-e5 embeddings
 
-### 🚀 My Tech Stack
----
+**MODA POS / CRM Macho** · point of sale, inventory and CRM for clothing stores · [live demo](https://moda-pos.vercel.app)
+Python, FastAPI, PostgreSQL, React, Docker
 
-### 📈 Contribution History
+Most repositories are private because they are client or product code. I am happy to walk through any of them on a call.
 
-![Snake animation](assets/github-snake-dark.svg)
+## Stack
 
+| Area | Tools |
+| --- | --- |
+| Languages | Python, TypeScript, SQL |
+| Backend | FastAPI, Fastify, aiogram 3, grammY, Celery, Socket.io |
+| AI and ML | Claude API, Gemini API, RAG with pgvector, LightGBM, CatBoost |
+| Data | PostgreSQL, PostGIS, Prisma, Redis |
+| Frontend | React, Next.js, Tailwind, Telegram Mini Apps |
+| Infrastructure | Docker Compose, Linux, systemd, GitHub Actions, Vercel |
+| Testing | pytest, vitest, Playwright, mypy strict |
 
-* 🤖 **AI Ecosystem:** OpenAI API | Python | LangChain
-* 🌐 **Code & Frameworks:** TypeScript | JavaScript | Node.js | Next.js | NestJS | React | Go
-* ⚙️ **Infrastructure & DBs:** Docker | Kubernetes | Linux | GitHub Actions | AWS | PostgreSQL | Redis
+## Background
 
----
+- Founder and teacher at TheCooperate, an IT and AI training center in Samarkand (since 2026)
+- Former instructor at IT Park: computer literacy, frontend, AI
+- School 21: software engineering program (Python, SQL, Linux, DevOps)
+- KIUT: Computer Science, 2nd year
+- Languages: Uzbek, Russian, English (B2)
 
-### 🎓 Education & Background
+## Contact
 
-* 🏫 **School 21** - Advanced Software Engineering & DevOps Program *(Final Stage)*.
-* 🏛️ **KIUT** - Pursuing Computer Science / Engineering Degree.
-* 💡 **Self-Education:** Currently completing advanced tech tracks to get certified by Harvard, MIT, and Stanford.
-
----
-
-### 📦 My Projects & Ventures
-
-* 🚗 **DrivePass** - Mobile app built with React Native, Capacitor, and Supabase. Scaling it for modern mobility challenges.
-* 🐋 **Whale App** - Pure TypeScript product ecosystem focused on performance and clean code architecture.
-* 🥷 **My Stealth AI Startup** - Building an AI-native SaaS product. Keeping details quiet for now, but shipping code daily.
-
----
-
-### 📬 Hit Me Up
-
-* ✈️ **Telegram:** [@the_cooperate](https://t.me)
-* 💼 **LinkedIn:** [://linkedin.com](https://://linkedin.com)
+[Telegram](https://t.me/the_cooperate) · [LinkedIn](https://www.linkedin.com/in/ozodjon-yuldashev-37baa4373/)
