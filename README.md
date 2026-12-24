@@ -6,7 +6,7 @@ AI / Software Engineer from Samarkand, Uzbekistan. I build backend and AI servic
 
 **MedQueue UZ** · electronic queue SaaS for clinics · [live demo](https://medqueue-demo.vercel.app)
 TypeScript, Fastify 5, Socket.io, Prisma, PostgreSQL, Redis, Next.js 15
-- 25-model database and a pure queue engine with 100% line coverage
+- 25-model database and a pure queue engine with 100% line coverage ([source](https://github.com/vesterium/medqueue-queue-engine))
 - Public API and HMAC-signed webhooks, staff audit log, patient consent, personal data export and deletion
 - AI booking assistant in Telegram with a fallback model
 - Offline mode for clinic screens, backups with restore checks, SMS alerts, 292 smoke checks against the live API
