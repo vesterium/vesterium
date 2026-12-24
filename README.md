@@ -20,7 +20,7 @@ Python, LightGBM, CatBoost, pandas, Parquet
 **Soliq Yordamchi** · RAG bot for the Tax Code of Uzbekistan (MVP)
 Python, aiogram, FastAPI, pgvector, Claude API, local multilingual-e5 embeddings
 
-**MODA POS / CRM Macho** · point of sale, inventory and CRM for clothing stores · [live demo](https://moda-pos.vercel.app)
+**MODA POS / CRM Macho** · point of sale, inventory and CRM for clothing stores
 Python, FastAPI, PostgreSQL, React, Docker
 
 Most repositories are private because they are client or product code. I am happy to walk through any of them on a call.
