@@ -14,7 +14,7 @@ TypeScript, Fastify 5, Socket.io, Prisma, PostgreSQL, Redis, Next.js 15
 **TradeOut** · ML research on Binance futures
 Python, LightGBM, CatBoost, pandas, Parquet
 - Full pipeline: order book and trade collection, features, labeling, Purged K-Fold, backtest with real fees and funding
-- 9 preregistered experiments on data since 2020. Result: no edge on public data. Found and fixed a leak that produced a false AUC of 0.74
+- 9 preregistered experiments on data since 2020. Result: no edge on public data. Found and fixed a labeling artifact behind a false AUC of 0.74: with fixed fees, the label tracked volatility, not price direction
 - Execution module with a risk guard and kill switch, 239 tests, testnet only
 
 **Soliq Yordamchi** · RAG bot for the Tax Code of Uzbekistan (MVP)
