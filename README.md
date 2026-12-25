@@ -1,6 +1,6 @@
 # Ozodjon Yuldashev
 
-AI / Software Engineer from Samarkand, Uzbekistan. I build backend and AI services in Python and TypeScript and take each one from database schema to deployment and tests.
+AI / Software Engineer from Samarkand, Uzbekistan. I build backend and AI services in TypeScript, JavaScript and Python and take each one from database schema to deployment and tests. My main focus is applied AI: LLM APIs, RAG, AI assistants, and agent-driven development where every result is verified by tests.
 
 ## Selected work
 
@@ -29,7 +29,7 @@ Most repositories are private because they are client or product code. I am happ
 
 | Area | Tools |
 | --- | --- |
-| Languages | Python, TypeScript, SQL |
+| Languages | TypeScript and JavaScript (primary), Python, SQL |
 | Backend | FastAPI, Fastify, aiogram 3, grammY, Celery, Socket.io |
 | AI and ML | Claude API, Gemini API, RAG with pgvector, LightGBM, CatBoost |
 | Data | PostgreSQL, PostGIS, Prisma, Redis |
