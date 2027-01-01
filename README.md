@@ -9,6 +9,14 @@ AI / Software Engineer from Samarkand, Uzbekistan. I build backend and AI servic
 **Meridian** · pick a cinema seat in 3D and see the screen from it before you pay · [try it](https://meridian-seat3d-eta.vercel.app)<br>
 TypeScript, React, React Three Fiber, Vite. Demo: payments are emulated
 
+<p><a href="https://mimo-kassy.vercel.app"><img src="assets/mimo.webp" width="70%" alt="Screen recording of Mimo Kassy: guests and waiters move around a 3D teahouse while the camera turns"></a> <a href="https://renta-premium.vercel.app"><img src="assets/renta.webp" width="28.5%" alt="Screen recording of Renta Premium: choosing a car and dragging a toy car along a road to set the rental period, the price updates"></a></p>
+
+**Mimo Kassy** · browser game: run a teahouse for 14 days and catch the staff stealing cash · [play](https://mimo-kassy.vercel.app)<br>
+JavaScript, three.js, esbuild. Game balance is checked by bots
+
+**Renta Premium** · car rental: Telegram Mini App, bot and CRM · [demo](https://renta-premium.vercel.app)<br>
+TypeScript, Next.js, Python, FastAPI, aiogram, PostgreSQL. Car photos: Wikimedia Commons
+
 **MedQueue UZ** · electronic queue SaaS for clinics · [live demo](https://medqueue-demo.vercel.app)<br>
 TypeScript, Fastify 5, Socket.io, Prisma, PostgreSQL, Redis, Next.js 15
 - 25-model database and a pure queue engine with 100% line coverage ([source](https://github.com/vesterium/medqueue-queue-engine))
