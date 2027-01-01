@@ -4,15 +4,30 @@ AI / Software Engineer from Samarkand, Uzbekistan. I build backend and AI servic
 
 ## Selected work
 
+<img src="assets/tracx2.webp" width="100%" alt="TraCX2 analysing a staged recording: a person shown as a mannequin puts an item in a pocket and the system raises an alert, then an ordinary movement gives no alert">
+
+**TraCX2** · research prototype that spots shoplifting on store cameras and sends the guard a clip<br>
+Python, PyTorch, YOLOv8 pose, TensorRT, OpenCV, Prometheus, Grafana, Docker
+- An alert normally needs two signals: a video model sees the hiding gesture, and the skeleton shows the palm in a pocket or bag. A very confident gesture can also raise it alone
+- People can be drawn as mannequins, so the video above has no faces. It is my own staged recording
+- On the staged lab dataset it catches 85 of 92 thefts with 14 false alarms. On footage from other places it catches only 27 of 117, with 1 false alarm. Closing that gap needs real store data, and that is the current work
+- 1229 automated checks
+
 <a href="https://meridian-seat3d-eta.vercel.app"><img src="assets/meridian.webp" width="100%" alt="Screen recording of Meridian: picking the two best seats in a 3D cinema hall, then looking at the screen from row F, seat 8"></a>
 
 **Meridian** · pick a cinema seat in 3D and see the screen from it before you pay · [try it](https://meridian-seat3d-eta.vercel.app)<br>
 TypeScript, React, React Three Fiber, Vite. Demo: payments are emulated
 
-<p><a href="https://renta-premium.vercel.app"><img src="assets/renta.webp" width="28.5%" alt="Screen recording of Renta Premium: choosing a car and dragging a toy car along a road to set the rental period, the price updates"></a></p>
+<p><a href="https://renta-premium.vercel.app"><img src="assets/renta.webp" width="32%" alt="Screen recording of Renta Premium: choosing a car and dragging a toy car along a road to set the rental period, the price updates"></a> <a href="https://anor-tma.vercel.app"><img src="assets/anor.webp" width="32%" alt="Screen recording of Anor: opening a bouquet and switching its size, the price updates"></a> <a href="https://veripath-three.vercel.app"><img src="assets/veripath.webp" width="32%" alt="Screen recording of VeriPath: a student skills passport and a list of open practices"></a></p>
 
 **Renta Premium** · car rental: Telegram Mini App, bot and CRM · [demo](https://renta-premium.vercel.app)<br>
 TypeScript, Next.js, Python, FastAPI, aiogram, PostgreSQL. Car photos: Wikimedia Commons
+
+**Anor** · flower shop as a Telegram Mini App · [open](https://anor-tma.vercel.app)<br>
+TypeScript, Next.js, Zustand, Tailwind
+
+**VeriPath** · paid student practice with verified skills · [demo](https://veripath-three.vercel.app)<br>
+TypeScript, Next.js, Prisma, PostgreSQL. All people and companies in the demo are fictional
 
 **MedQueue UZ** · electronic queue SaaS for clinics · [live demo](https://medqueue-demo.vercel.app)<br>
 TypeScript, Fastify 5, Socket.io, Prisma, PostgreSQL, Redis, Next.js 15
