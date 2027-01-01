@@ -15,34 +15,60 @@ Python, PyTorch, YOLOv8 pose, TensorRT, OpenCV, Prometheus, Grafana, Docker
 
 <sub>Footage: <a href="https://data.mendeley.com/datasets/r3yjf35hzr/1">Shoplifting Dataset (2022)</a>, M. A. Ansari and D. K. Singh, MNNIT Allahabad, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped, recolored, faces blurred, overlay added</sub>
 
-<a href="https://meridian-seat3d-eta.vercel.app"><img src="assets/meridian.webp" width="100%" alt="Screen recording of Meridian: picking the two best seats in a 3D cinema hall, then looking at the screen from row F, seat 8"></a>
-
-**Meridian** · pick a cinema seat in 3D and see the screen from it before you pay · [try it](https://meridian-seat3d-eta.vercel.app)<br>
-TypeScript, React, React Three Fiber, Vite. Demo: payments are emulated
-
-<p><a href="https://renta-premium.vercel.app"><img src="assets/renta.webp" width="32%" alt="Screen recording of Renta Premium: choosing a car and dragging a toy car along a road to set the rental period, the price updates"></a> <a href="https://anor-tma.vercel.app"><img src="assets/anor.webp" width="32%" alt="Screen recording of Anor: opening a bouquet and switching its size, the price updates"></a> <a href="https://veripath-three.vercel.app"><img src="assets/veripath.webp" width="32%" alt="Screen recording of VeriPath: a student skills passport and a list of open practices"></a></p>
-
-**Renta Premium** · car rental: Telegram Mini App, bot and CRM · [demo](https://renta-premium.vercel.app)<br>
-TypeScript, Next.js, Python, FastAPI, aiogram, PostgreSQL. Car photos: Wikimedia Commons, orange Zeekr by User3204, CC BY-SA 4.0
-
-**Anor** · flower shop as a Telegram Mini App · [open](https://anor-tma.vercel.app)<br>
-TypeScript, Next.js, Zustand, Tailwind
-
-**VeriPath** · paid student practice with verified skills · [demo](https://veripath-three.vercel.app)<br>
-TypeScript, Next.js, Prisma, PostgreSQL. All people and companies in the demo are fictional
+<a href="https://medqueue-demo.vercel.app"><img src="assets/medqueue.webp" width="100%" alt="MedQueue on three screens at once: the doctor calls the next patient, the waiting room screen changes, then the doctor gets free early and the patient's phone offers to come in now"></a>
 
 **MedQueue UZ** · electronic queue SaaS for clinics · [live demo](https://medqueue-demo.vercel.app)<br>
-TypeScript, Fastify 5, Socket.io, Prisma, PostgreSQL, Redis, Next.js 15
+TypeScript, Fastify 5, Socket.io, Prisma, PostgreSQL, Redis, Next.js 15. All people in the recording are fictional
+- One click by the doctor updates the waiting room screen and the patient's phone. If a visit ends early, the free slot is offered to the next patient
 - 25-model database and a pure queue engine with 100% line coverage ([source](https://github.com/vesterium/medqueue-queue-engine))
 - Public API and HMAC-signed webhooks, staff audit log, patient consent, personal data export and deletion
 - AI booking assistant in Telegram with a fallback model
 - Offline mode for clinic screens, backups with restore checks, SMS alerts, 292 smoke checks against the live API
+
+<p><a href="https://myfituz.expo.app"><img src="assets/myfit.webp" width="32%" alt="Screen recording of MyFit: a calorie plan is ready, then a dish is added to lunch and the daily total changes"></a> <a href="https://drive-pass-seven.vercel.app"><img src="assets/drivepass.webp" width="32%" alt="Screen recording of DrivePass+ with demo data: subscription, map of car washes, a selected car wash"></a> <a href="https://veripath-three.vercel.app"><img src="assets/veripath.webp" width="32%" alt="Screen recording of VeriPath: a student skills passport and a list of open practices"></a></p>
+
+**MyFit** · calorie and workout tracker for iOS, Android and web · [open](https://myfituz.expo.app)<br>
+TypeScript, React Native, Expo, NativeWind, Zustand, Supabase
+- Food log by search, barcode, photo or plain text, with Uzbek dishes in the base
+- Three languages, 750+ automated tests
+
+**DrivePass+** · car wash subscription: app, API and two Telegram bots · [open](https://drive-pass-seven.vercel.app)<br>
+TypeScript, React, Capacitor, Python, FastAPI, aiogram, PostgreSQL. The recording uses demo data
+
+**VeriPath** · paid student practice with verified skills · [demo](https://veripath-three.vercel.app)<br>
+TypeScript, Next.js, Prisma, PostgreSQL. All people and companies in the demo are fictional
+
+<a href="https://thecooperate.uz/en"><img src="assets/thecooperate.webp" width="100%" alt="Screen recording of the TheCooperate site: the main page, learning directions and the digital certificate"></a>
+
+**TheCooperate** · site, student journal and personal area of my own IT training center · [thecooperate.uz](https://thecooperate.uz/en)<br>
+TypeScript, Next.js 16, Prisma 7, PostgreSQL
+- Certificates are signed with Ed25519 and checked by QR code, so changing a name or a date breaks the signature
+- Three languages, online lessons, grades, homework and applications in one admin panel
+
+### More systems
+
+**StroyControl** · money control for private construction, run from Telegram<br>
+Python, aiogram, PostgreSQL with triggers and row-level security. The foreman reports expenses with photos, the client approves large ones. 220+ tests
+
+**Opos** · loss prevention at the checkout: matches video with receipts<br>
+Python, FastAPI, ONNX Runtime, RF-DETR, ffmpeg. Working MVP on a simulated checkout, not yet tested in a real store. 240+ tests
+
+**WorkPulse AI** · shows from camera video who is at their workplace<br>
+Python, FastAPI, YOLO pose, WebSocket, Next.js 15, Redis
 
 **TradeOut** · ML research on Binance futures<br>
 Python, LightGBM, CatBoost, pandas, Parquet
 - Full pipeline: order book and trade collection, features, labeling, Purged K-Fold, backtest with real fees and funding
 - 9 preregistered experiments on data since 2020. Result: no edge on public data. Found and fixed a labeling artifact behind a false AUC of 0.74: with fixed fees, the label tracked volatility, not price direction
 - Execution module with a risk guard and kill switch, 239 tests, testnet only
+
+**MARAKA OS** · backend and CRM for memorial ceremonies<br>
+TypeScript, Fastify 5, PostgreSQL 16, Redis 7. Modular monolith with a transactional outbox. 160 tests
+
+<a href="https://meridian-seat3d-eta.vercel.app"><img src="assets/meridian.webp" width="100%" alt="Screen recording of Meridian: picking the two best seats in a 3D cinema hall, then looking at the screen from row F, seat 8"></a>
+
+**Meridian** · pick a cinema seat in 3D and see the screen from it before you pay · [try it](https://meridian-seat3d-eta.vercel.app)<br>
+TypeScript, React, React Three Fiber, Vite. Demo: payments are emulated
 
 **Soliq Yordamchi** · RAG bot for the Tax Code of Uzbekistan (MVP)<br>
 Python, aiogram, FastAPI, pgvector, Claude API, local multilingual-e5 embeddings
@@ -58,9 +84,9 @@ Most repositories are private because they are client or product code. I am happ
 | --- | --- |
 | Languages | TypeScript and JavaScript (primary), Python, SQL |
 | Backend | FastAPI, Fastify, aiogram 3, grammY, Celery, Socket.io |
-| AI and ML | Claude API, Gemini API, RAG with pgvector, LightGBM, CatBoost |
+| AI and ML | Claude API, Gemini API, RAG with pgvector, PyTorch, YOLO, ONNX, LightGBM, CatBoost |
 | Data | PostgreSQL, PostGIS, Prisma, Redis |
-| Frontend | React, Next.js, Tailwind, Telegram Mini Apps |
+| Frontend and mobile | React, Next.js, React Native, Expo, Tailwind, Telegram Mini Apps |
 | Infrastructure | Docker Compose, Linux, systemd, GitHub Actions, Vercel |
 | Testing | pytest, vitest, Playwright, mypy strict |
 
