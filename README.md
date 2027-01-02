@@ -65,11 +65,6 @@ Python, LightGBM, CatBoost, pandas, Parquet
 **MARAKA OS** · backend and CRM for memorial ceremonies<br>
 TypeScript, Fastify 5, PostgreSQL 16, Redis 7. Modular monolith with a transactional outbox. 160 tests
 
-<a href="https://meridian-seat3d-eta.vercel.app"><img src="assets/meridian.webp" width="100%" alt="Screen recording of Meridian: picking the two best seats in a 3D cinema hall, then looking at the screen from row F, seat 8"></a>
-
-**Meridian** · pick a cinema seat in 3D and see the screen from it before you pay · [try it](https://meridian-seat3d-eta.vercel.app)<br>
-TypeScript, React, React Three Fiber, Vite. Demo: payments are emulated
-
 **Soliq Yordamchi** · RAG bot for the Tax Code of Uzbekistan (MVP)<br>
 Python, aiogram, FastAPI, pgvector, Claude API, local multilingual-e5 embeddings
 
